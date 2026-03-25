@@ -50,7 +50,7 @@ export default function LocationMap() {
           {[
             { label: "Address", value: "Mall Road, near Ropeway, Mussoorie" },
             { label: "Phone", value: "+91 90000 83725" },
-            { label: "Check-in / Check-out", value: "12:00 PM / 11:00 AM" },
+            { label: "Check-in / Check-out", value: "12:00 PM / 10:00 AM" },
           ].map((item, i) => (
             <div
               key={i}

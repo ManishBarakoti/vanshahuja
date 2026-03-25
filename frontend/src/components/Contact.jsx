@@ -13,7 +13,7 @@ const WA_SVG = () => (
 const INFO_ITEMS = [
   { icon: Phone, label: "Phone / WhatsApp", value: "+91 90000 83725" },
   { icon: MapPin, label: "Location", value: "Mall Road, near Ropeway, Mussoorie" },
-  { icon: Clock, label: "Check-in / Check-out", value: "12:00 PM  /  11:00 AM" },
+  { icon: Clock, label: "Check-in / Check-out", value: "12:00 PM  /  10:00 AM" },
 ];
 
 const FIELD_CLASS =
