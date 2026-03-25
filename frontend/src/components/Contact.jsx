@@ -233,10 +233,12 @@ export default function Contact() {
               <button
                 type="submit"
                 data-testid="contact-submit-btn"
-                className="w-full flex items-center justify-center gap-3 bg-[#0F172A] hover:bg-[#1E293B] text-white font-bold py-4 rounded-sm text-sm uppercase tracking-widest transition-all duration-300 hover:-translate-y-0.5 shadow-[0_4px_20px_rgba(15,23,42,0.3)] mt-1"
+                className="w-full flex items-center justify-center gap-2.5 bg-[#0F172A] hover:bg-[#1E293B] text-white font-bold py-4 rounded-sm transition-all duration-300 hover:-translate-y-0.5 shadow-[0_4px_20px_rgba(15,23,42,0.3)] mt-1"
               >
-                <MessageCircle size={17} />
-                Send Booking Request via WhatsApp
+                <MessageCircle size={16} className="flex-shrink-0" />
+                <span className="text-xs sm:text-sm uppercase tracking-[0.12em] sm:tracking-widest">
+                  Send Booking Request via WhatsApp
+                </span>
               </button>
               <p className="text-center text-[#9CA3AF] text-xs mt-2">
                 Your details will be sent securely via WhatsApp
