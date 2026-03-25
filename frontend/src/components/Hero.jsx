@@ -39,11 +39,14 @@ export default function Hero() {
         </h1>
 
         <p className="font-playfair text-xl md:text-2xl text-white/75 italic mb-3 hero-delay-3">
-          at Hotel Paradise Inn
+          at Hotel Paradise Inn, Mussoorie
         </p>
 
-        <p className="text-base md:text-lg text-white/60 mb-10 max-w-xl mx-auto leading-relaxed hero-delay-4">
+        <p className="text-base md:text-lg text-white/60 mb-4 max-w-xl mx-auto leading-relaxed hero-delay-4">
           Book your stay directly with us &mdash; Best price guaranteed
+        </p>
+        <p className="text-sm text-[#D4AF37]/70 mb-10 max-w-lg mx-auto hero-delay-4 tracking-wide">
+          Mall Road, near Ropeway &bull; Mussoorie, Uttarakhand
         </p>
 
         {/* Decorative line */}

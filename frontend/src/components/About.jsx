@@ -24,18 +24,23 @@ export default function About() {
           >
             <p className="section-overline mb-4">Our Story</p>
             <h2 className="font-playfair text-4xl md:text-5xl font-bold text-[#0F172A] leading-tight mb-6">
-              A Home Away
-              <span className="block text-[#D4AF37]">From Home</span>
+              Luxury Stays in
+              <span className="block text-[#D4AF37]">Mussoorie</span>
             </h2>
-            <div className="gold-divider mb-8" />
+            <div className="gold-divider mb-6" />
+            {/* Location badge */}
+            <div className="flex items-start gap-2.5 mb-6 p-3.5 border-l-2 border-[#D4AF37] bg-[#D4AF37]/5">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" width="16" height="16" className="text-[#D4AF37] flex-shrink-0 mt-0.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span className="text-[#57534E] text-sm leading-relaxed">
+                Located at <strong className="text-[#0F172A]">centre of Mall Road</strong> near Ropeway, Mussoorie Mall Road, Uttarakhand
+              </span>
+            </div>
             <p className="text-[#57534E] text-base md:text-lg leading-relaxed mb-6">
-              Nestled in the heart of the city, Hotel Paradise Inn offers a perfect blend of modern
-              luxury and homely warmth. From the moment you arrive, our thoughtfully designed spaces
-              and personalized service ensure every stay becomes an unforgettable experience.
+              Hotel Paradise Inn sits at the heart of Mussoorie's famous Mall Road, offering a perfect blend of
+              mountain luxury and homely warmth. Wake up to breathtaking cloud-sea views right from your window.
             </p>
             <p className="text-[#57534E] text-base leading-relaxed mb-10">
-              Whether you're traveling for business or leisure, our rooms are crafted to give you
-              the best comfort at the most honest price — directly, with no middleman.
+              Whether you're here for a romantic getaway, family holiday, or a peaceful retreat — our rooms are crafted for your best comfort at honest, direct prices.
             </p>
 
             {/* Highlights */}
@@ -70,8 +75,8 @@ export default function About() {
               />
               {/* Stat overlay */}
               <div className="absolute bottom-6 left-6 bg-[#0F172A]/85 backdrop-blur-sm px-6 py-4 rounded-sm border-l-2 border-[#D4AF37]">
-                <p className="text-[#D4AF37] text-2xl font-bold font-playfair">5+</p>
-                <p className="text-white/70 text-sm">Years of Excellence</p>
+                <p className="text-[#D4AF37] text-lg font-bold font-playfair">Mall Road</p>
+                <p className="text-white/70 text-sm">Mussoorie, Uttarakhand</p>
               </div>
             </div>
           </div>

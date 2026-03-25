@@ -33,7 +33,7 @@ const BrandLogo = () => (
       className="font-montserrat uppercase tracking-[0.28em] text-[9px] sm:text-[10px] font-semibold"
       style={{ color: "rgba(212,175,55,0.75)" }}
     >
-      Inn Homestays
+      Hotel · Mussoorie
     </span>
   </div>
 );

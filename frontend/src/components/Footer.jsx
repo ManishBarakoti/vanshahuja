@@ -29,7 +29,7 @@ const FooterBrand = () => (
       className="font-montserrat uppercase tracking-[0.3em] text-[10px] font-semibold"
       style={{ color: "rgba(212,175,55,0.65)" }}
     >
-      Inn Homestays
+      Hotel · Mussoorie
     </span>
   </div>
 );
@@ -128,7 +128,7 @@ export default function Footer() {
               </li>
               <li className="flex items-start gap-3 text-white/50 text-sm">
                 <MapPin size={15} className="mt-0.5 flex-shrink-0 text-[#D4AF37]/60" />
-                Hotel Paradise Inn, India
+                Mall Road, near Ropeway, Mussoorie
               </li>
             </ul>
           </div>

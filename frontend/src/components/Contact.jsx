@@ -11,8 +11,8 @@ const WA_SVG = () => (
 );
 
 const INFO_ITEMS = [
-  { icon: Phone, label: "Phone / WhatsApp", value: PHONE_DISPLAY },
-  { icon: MapPin, label: "Location", value: "Hotel Paradise Inn, India" },
+  { icon: Phone, label: "Phone / WhatsApp", value: "+91 90000 83725" },
+  { icon: MapPin, label: "Location", value: "Mall Road, near Ropeway, Mussoorie" },
   { icon: Clock, label: "Check-in / Check-out", value: "12:00 PM  /  11:00 AM" },
 ];
 
@@ -206,9 +206,8 @@ export default function Contact() {
                       className={`${FIELD_CLASS} appearance-none cursor-pointer`}
                     >
                       <option value="">Select a room type</option>
-                      <option value="Deluxe Room (₹1,500/night)">Deluxe Room — ₹1,500 / night</option>
-                      <option value="Super Deluxe Room (₹2,500/night)">Super Deluxe Room — ₹2,500 / night</option>
-                      <option value="Family Room (₹4,000/night)">Family Room — ₹4,000 / night</option>
+                      <option value="Deluxe Non Balcony (₹3,000/night)">Deluxe Non Balcony — ₹3,000 / night</option>
+                      <option value="Deluxe Balcony (₹3,500/night)">Deluxe Balcony — ₹3,500 / night</option>
                     </select>
                     <ChevronDown size={15} className="absolute right-3.5 top-1/2 -translate-y-1/2 text-[#9CA3AF] pointer-events-none" />
                   </div>
