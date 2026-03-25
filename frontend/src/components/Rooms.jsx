@@ -25,7 +25,13 @@ const ROOMS = [
     badge: "Most Popular",
     description: "Stunning room with private balcony offering panoramic Mussoorie valley views. Wake up above the clouds with dramatic mirror panels and premium décor.",
     amenities: ["Free WiFi", "Smart TV", "Private Balcony", "Panoramic Valley View"],
-    images: [IMAGES.superDeluxe, IMAGES.lobby, IMAGES.deluxe],
+    images: [
+      "https://customer-assets.emergentagent.com/job_paradise-resort-hub/artifacts/2rxzr9by_Paradise%20Inn~Valley%20View%20Room%28with%20balcony%29-images-3.jpg",
+      "https://customer-assets.emergentagent.com/job_paradise-resort-hub/artifacts/rc6m1xpk_Paradise%20Inn~Valley%20View%20Room%28with%20balcony%29-images-14.jpg",
+      "https://customer-assets.emergentagent.com/job_paradise-resort-hub/artifacts/zxfrp5uh_Paradise%20Inn~Valley%20View%20Room%28with%20balcony%29-images-15.jpg",
+      "https://customer-assets.emergentagent.com/job_paradise-resort-hub/artifacts/irv8whzy_Paradise%20Inn~Valley%20View%20Room%28with%20balcony%29-images-13.jpg",
+      "https://customer-assets.emergentagent.com/job_paradise-resort-hub/artifacts/7gx4g5py_Paradise%20Inn~Deluxe%20Non%20View%20Room%28without%20balcony%29%20%281%29_page-0012.jpg",
+    ],
     waMsg: "Hi%2C%20I%20want%20to%20enquire%20about%20Deluxe%20Balcony%20Room%20at%20Hotel%20Paradise%20Inn%2C%20Mussoorie",
   },
 ];
