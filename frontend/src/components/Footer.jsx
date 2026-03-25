@@ -146,6 +146,22 @@ export default function Footer() {
           </p>
         </div>
       </div>
+
+      {/* Developer Credit */}
+      <div className="border-t border-white/5 py-4 px-4 bg-[#050A12]">
+        <p className="text-center text-white/30 text-xs tracking-wide">
+          Developed by{" "}
+          <a
+            href="https://manishbarakoti.online"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-testid="dev-credit-link"
+            className="text-[#D4AF37]/70 hover:text-[#D4AF37] font-medium transition-colors duration-200 hover:underline underline-offset-2"
+          >
+            Manish Barakoti
+          </a>
+        </p>
+      </div>
     </footer>
   );
 }
