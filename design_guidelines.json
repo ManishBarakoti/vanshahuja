@@ -1,0 +1,159 @@
+{
+  "project_name": "Paradise Inn Homestays",
+  "design_philosophy": {
+    "identity": "E1 - The Anti-AI Designer",
+    "core_values": [
+      "Affordable Luxury",
+      "Serenity",
+      "Exclusivity",
+      "Modern Comfort"
+    ],
+    "visual_style": "Premium Minimalist with Gold Accents",
+    "emotion": "Relaxation, Trust, Aspiration"
+  },
+  "typography": {
+    "font_family": {
+      "heading": "Playfair Display, serif",
+      "body": "Plus Jakarta Sans, sans-serif",
+      "accent": "Montserrat, sans-serif"
+    },
+    "scale": {
+      "h1": "text-5xl md:text-7xl font-bold tracking-tight leading-tight",
+      "h2": "text-4xl md:text-5xl font-semibold tracking-tight",
+      "h3": "text-2xl md:text-3xl font-medium",
+      "body_lg": "text-lg md:text-xl leading-relaxed text-muted-foreground",
+      "body": "text-base leading-relaxed text-muted-foreground",
+      "overline": "text-xs md:text-sm font-bold uppercase tracking-[0.2em] text-gold-500"
+    },
+    "installation": "Import from Google Fonts: Playfair Display (400,600,700), Plus Jakarta Sans (400,500,600), Montserrat (600,700)"
+  },
+  "colors": {
+    "palette": {
+      "primary": {
+        "DEFAULT": "#0F172A",
+        "foreground": "#F8FAFC"
+      },
+      "secondary": {
+        "DEFAULT": "#F5F5F4",
+        "foreground": "#1C1917"
+      },
+      "accent": {
+        "DEFAULT": "#D4AF37",
+        "hover": "#B5952F",
+        "foreground": "#FFFFFF"
+      },
+      "background": "#FAFAF9",
+      "foreground": "#1C1917",
+      "muted": {
+        "DEFAULT": "#E7E5E4",
+        "foreground": "#57534E"
+      },
+      "card": {
+        "DEFAULT": "#FFFFFF",
+        "foreground": "#1C1917"
+      }
+    },
+    "gradients": {
+      "gold_text": "bg-clip-text text-transparent bg-gradient-to-r from-[#D4AF37] via-[#F3E5AB] to-[#D4AF37]",
+      "navy_overlay": "bg-gradient-to-b from-[#0F172A]/80 to-[#0F172A]/40",
+      "hero_overlay": "bg-black/40"
+    },
+    "utility_classes": {
+      "bg-gold": "bg-[#D4AF37]",
+      "text-gold": "text-[#D4AF37]",
+      "border-gold": "border-[#D4AF37]"
+    }
+  },
+  "layout": {
+    "container": "container mx-auto px-4 md:px-6 max-w-7xl",
+    "spacing": {
+      "section_py": "py-20 md:py-32",
+      "element_gap": "gap-8 md:gap-12"
+    },
+    "grid_systems": {
+      "bento_gallery": "grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-6 auto-rows-[300px]",
+      "feature_grid": "grid grid-cols-1 md:grid-cols-3 gap-8"
+    },
+    "border_radius": {
+      "card": "rounded-none",
+      "button": "rounded-full"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-[#D4AF37] text-white hover:bg-[#B5952F] rounded-full px-8 py-6 text-lg font-medium transition-all duration-300 shadow-[0_4px_14px_0_rgba(212,175,55,0.39)] hover:shadow-[0_6px_20px_rgba(212,175,55,0.23)] hover:-translate-y-1",
+      "outline": "border-2 border-[#D4AF37] text-[#D4AF37] hover:bg-[#D4AF37] hover:text-white rounded-full px-8 py-6 text-lg font-medium transition-all duration-300",
+      "ghost": "text-primary hover:text-[#D4AF37] hover:bg-transparent transition-colors duration-200"
+    },
+    "cards": {
+      "room_card": "group relative overflow-hidden bg-white shadow-lg hover:shadow-xl transition-all duration-300 border-b-4 border-[#D4AF37]",
+      "feature_card": "p-8 bg-secondary/30 border border-border/50 hover:border-[#D4AF37]/30 transition-colors duration-300"
+    },
+    "navigation": {
+      "header": "fixed top-0 w-full z-50 transition-all duration-300",
+      "scrolled": "bg-white/90 backdrop-blur-md shadow-sm py-4",
+      "transparent": "bg-transparent py-6"
+    }
+  },
+  "visual_enhancers": {
+    "shadows": {
+      "luxury": "shadow-[0_20px_50px_rgba(8,_112,_184,_0.7)]",
+      "soft": "shadow-[0_8px_30px_rgb(0,0,0,0.04)]"
+    },
+    "animations": {
+      "scroll_reveal": "opacity-0 translate-y-8 transition-all duration-700 ease-out",
+      "visible": "opacity-100 translate-y-0",
+      "hover_zoom": "transition-transform duration-700 hover:scale-105"
+    },
+    "textures": {
+      "noise": "bg-[url('https://grainy-gradients.vercel.app/noise.svg')] opacity-20"
+    }
+  },
+  "media": {
+    "image_urls": {
+      "hero_bg": "https://images.unsplash.com/photo-1625244724120-1fd1d34d00f6?q=85&w=1920&auto=format&fit=crop",
+      "about_highlight": "https://images.unsplash.com/photo-1770028711694-456745837ede?q=85&w=1200&auto=format&fit=crop",
+      "rooms": {
+        "deluxe": "https://images.unsplash.com/photo-1759264244764-2cb80f1a67bd?q=85&w=800&auto=format&fit=crop",
+        "super_deluxe": "https://images.unsplash.com/photo-1758448755969-8791367cf5c5?q=85&w=800&auto=format&fit=crop",
+        "family": "https://images.pexels.com/photos/3688261/pexels-photo-3688261.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      "gallery": [
+        "https://images.unsplash.com/photo-1693842899089-f5058316ad0e?q=85&w=800&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1765766600805-e75c44124d2c?q=85&w=800&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1760546120487-ccb54df9838c?q=85&w=800&auto=format&fit=crop",
+        "https://images.pexels.com/photos/6585741/pexels-photo-6585741.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      ]
+    },
+    "logo_placeholder": "https://via.placeholder.com/200x60/000000/D4AF37?text=Paradise+Inn"
+  },
+  "content_strategy": {
+    "whatsapp_number": "9000083725",
+    "whatsapp_message": "Hi, I want to book a room at Hotel Paradise Inn",
+    "cta_text": "Book Your Stay",
+    "room_prices": {
+      "deluxe": "₹1500",
+      "super_deluxe": "₹2500",
+      "family": "₹4000"
+    }
+  },
+  "instructions_to_main_agent": [
+    "1. Setup: Install 'lucide-react' and 'framer-motion' if not present.",
+    "2. Theme: Force Light Mode by default, but use Dark Navy sections for contrast (Footer, Hero Overlay).",
+    "3. Typography: Load Playfair Display and Plus Jakarta Sans from Google Fonts in index.css.",
+    "4. Navigation: Create a sticky header that starts transparent and becomes white/glassy on scroll.",
+    "5. WhatsApp: Implement the sticky WhatsApp float button at bottom-right (z-50).",
+    "6. Rooms: Create a card component that highlights the price and features clearly.",
+    "7. Forms: The contact form should just be a visual wrapper that redirects to WhatsApp on submit.",
+    "8. Footer: Make it large, dark navy background with gold text/links.",
+    "9. Animations: Use scroll-triggered fade-ins for all major sections using Framer Motion.",
+    "10. Map: Use an iframe embed for Google Maps in the Location section."
+  ],
+  "universal_guidelines": [
+    "Do not use gradients for backgrounds unless specified (Gold text is okay).",
+    "Avoid generic 'center-aligned' layouts for everything. Use asymmetry in the About section.",
+    "Buttons must have a hover state that lifts them up slightly.",
+    "Images must have a subtle zoom effect on hover.",
+    "Use 'data-testid' for all interactive elements."
+  ]
+}
