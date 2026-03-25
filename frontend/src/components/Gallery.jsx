@@ -30,7 +30,7 @@ export default function Gallery() {
         </div>
 
         {/* Bento Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-3 md:grid-rows-2 gap-4 md:gap-5 auto-rows-[260px]">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-5 [&>div]:h-64 md:[&>div]:h-auto" style={{gridTemplateRows: "280px 280px"}}>
           {GALLERY_ITEMS.map((item, i) => (
             <div
               key={i}

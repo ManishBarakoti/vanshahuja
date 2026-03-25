@@ -62,14 +62,14 @@ export default function WhyChooseUs() {
           {FEATURES.map((f, i) => (
             <div
               key={i}
-              className={`group p-7 border border-white/10 hover:border-[#D4AF37]/40 rounded-sm transition-all duration-300 hover:-translate-y-2 bg-white/5 hover:bg-white/8 reveal reveal-delay-${i + 1} ${isVisible ? "is-visible" : ""}`}
+              className={`group p-7 border border-white/15 hover:border-[#D4AF37]/50 rounded-sm transition-all duration-300 hover:-translate-y-2 bg-[#1E293B] hover:bg-[#263548] reveal reveal-delay-${i + 1} ${isVisible ? "is-visible" : ""}`}
               data-testid={`feature-card-${i}`}
             >
               <div className="w-12 h-12 rounded-full bg-[#D4AF37]/15 flex items-center justify-center mb-5 group-hover:bg-[#D4AF37]/25 transition-colors duration-300">
                 <f.icon size={22} className="text-[#D4AF37]" />
               </div>
               <h3 className="font-playfair text-xl font-semibold text-white mb-3">{f.title}</h3>
-              <p className="text-white/55 text-sm leading-relaxed">{f.desc}</p>
+              <p className="text-white/75 text-sm leading-relaxed">{f.desc}</p>
             </div>
           ))}
         </div>
