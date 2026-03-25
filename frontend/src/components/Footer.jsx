@@ -1,10 +1,38 @@
-import { Phone, MapPin, Mail, Instagram, Facebook } from "lucide-react";
-import { LOGO_URL, WHATSAPP_URL, PHONE_DISPLAY, PHONE_RAW } from "../constants";
+import { Phone, MapPin, Instagram, Facebook } from "lucide-react";
+import { WHATSAPP_URL, PHONE_DISPLAY, PHONE_RAW } from "../constants";
 
 const goTo = (e, href) => {
   e.preventDefault();
   document.querySelector(href)?.scrollIntoView({ behavior: "smooth" });
 };
+
+/* Footer brand logo – text-based, larger for footer */
+const FooterBrand = () => (
+  <div className="flex flex-col items-start leading-none mb-5">
+    <span
+      className="font-playfair font-bold text-3xl tracking-[0.08em]"
+      style={{
+        background: "linear-gradient(135deg, #C9A227 0%, #F3E190 45%, #C9A227 100%)",
+        WebkitBackgroundClip: "text",
+        WebkitTextFillColor: "transparent",
+        backgroundClip: "text",
+      }}
+    >
+      PARADISE
+    </span>
+    <div className="flex items-center gap-1.5 w-full my-[3px]">
+      <div className="h-px flex-1 bg-gradient-to-r from-[#D4AF37]/70 to-transparent" />
+      <div className="w-1 h-1 bg-[#D4AF37]/50 rotate-45 flex-shrink-0" />
+      <div className="h-px flex-1 bg-gradient-to-l from-[#D4AF37]/70 to-transparent" />
+    </div>
+    <span
+      className="font-montserrat uppercase tracking-[0.3em] text-[10px] font-semibold"
+      style={{ color: "rgba(212,175,55,0.65)" }}
+    >
+      Inn Homestays
+    </span>
+  </div>
+);
 
 export default function Footer() {
   return (
@@ -17,11 +45,7 @@ export default function Footer() {
           {/* Brand */}
           <div className="md:col-span-2">
             <a href="#home" onClick={(e) => goTo(e, "#home")} data-testid="footer-logo">
-              <img
-                src={LOGO_URL}
-                alt="Paradise Inn Homestays"
-                className="h-16 w-auto object-contain mb-5"
-              />
+              <FooterBrand />
             </a>
             <p className="text-white/50 text-sm leading-relaxed max-w-xs mb-6">
               A premium homestay experience in the heart of the city. Comfort, luxury, and warmth —

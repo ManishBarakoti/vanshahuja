@@ -42,8 +42,8 @@ Goal: Maximize direct bookings via WhatsApp.
 ### Phase 1 (MVP) — March 2026
 
 **Components Built:**
-- `Header.jsx` — Sticky header (transparent → dark navy on scroll), logo, nav links, mobile hamburger
-- `Hero.jsx` — Full-screen hero with lobby image background, dark overlay, gold typography, dual CTAs
+- `Header.jsx` — Sticky header (transparent → dark navy on scroll), **premium text-based brand logo** (gold gradient Playfair Display + Montserrat), nav links with gold underline hover, mobile hamburger, improved padding
+- `Footer.jsx` — Updated with matching text-based brand logo (larger size for footer)
 - `About.jsx` — Asymmetric layout with room image + 4 highlights with gold checkmarks
 - `Rooms.jsx` — 3 room cards (Deluxe ₹1500, Super Deluxe ₹2500, Family ₹4000) with uploaded images, price badges, amenity tags, WhatsApp enquiry buttons
 - `Gallery.jsx` — Bento grid with all 4 uploaded images (row-span/col-span layout)
