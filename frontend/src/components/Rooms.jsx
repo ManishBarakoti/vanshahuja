@@ -10,7 +10,13 @@ const ROOMS = [
     badge: "Best Value",
     description: "Elegantly designed room with premium wooden interiors and rich gold accents. Perfect for couples and solo travellers seeking comfort in the hills.",
     amenities: ["Free WiFi", "Smart TV", "24/7 Hot Water", "Mountain View"],
-    images: [IMAGES.deluxe, IMAGES.bathroom],
+    images: [
+      "https://customer-assets.emergentagent.com/job_paradise-resort-hub/artifacts/ec9jlwal_Paradise%20Inn~Deluxe%20Non%20View%20Room%28without%20balcony%29%20%281%29_page-0002.jpg",
+      "https://customer-assets.emergentagent.com/job_paradise-resort-hub/artifacts/407i7je1_Paradise%20Inn~Deluxe%20Non%20View%20Room%28without%20balcony%29%20%281%29_page-0003.jpg",
+      "https://customer-assets.emergentagent.com/job_paradise-resort-hub/artifacts/uxzhz0xz_Paradise%20Inn~Deluxe%20Non%20View%20Room%28without%20balcony%29%20%281%29_page-0005.jpg",
+      "https://customer-assets.emergentagent.com/job_paradise-resort-hub/artifacts/v7r6ciip_Paradise%20Inn~Deluxe%20Non%20View%20Room%28without%20balcony%29%20%281%29_page-0006.jpg",
+      "https://customer-assets.emergentagent.com/job_paradise-resort-hub/artifacts/nks1l52k_Paradise%20Inn~Deluxe%20Non%20View%20Room%28without%20balcony%29%20%281%29_page-0009.jpg",
+    ],
     waMsg: "Hi%2C%20I%20want%20to%20enquire%20about%20Deluxe%20Non%20Balcony%20Room%20at%20Hotel%20Paradise%20Inn%2C%20Mussoorie",
   },
   {
